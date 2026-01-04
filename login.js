@@ -47,7 +47,7 @@ authBtn.onclick = () => {
       return;
     }
     localStorage.setItem("currentUser", username);
-    window.location.href = "./giaodien.html";
+    window.location.href = "./index.html";
   } else {
     // Đăng ký
     if (users[username]) {
@@ -58,7 +58,7 @@ authBtn.onclick = () => {
     localStorage.setItem("users", JSON.stringify(users));
     alert("Đăng ký thành công! Hãy đăng nhập lại.");
     isLogin = true;
-    clearInputs(); // 🧹 Xóa dữ liệu sau khi đăng ký thành công
-    updateMode(); // 🔄 Chuyển về chế độ đăng nhập
+    clearInputs(); //  Xóa dữ liệu sau khi đăng ký thành công
+    updateMode(); //  Chuyển về chế độ đăng nhập
   }
 };
